@@ -1,0 +1,1 @@
+Welcome to the angular-chess wiki! I want this to be a complete chess site capable of playing 1v1 against another player, or against the computer. The home page will be a promotion of self, with a short bio. I want the site to be extensible, such that it could function as a hub that could be the host of the other games I've created: Albrecht's Descent and Cupface. 
